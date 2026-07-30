@@ -16,6 +16,9 @@ status: 完成
 
 - [[pytest-xdist 并行 - 导出文件加 worker_id 后缀]]
 - [[requests 默认连接池够用原则]]
+- [[JMeter - Cookie 缺失时用 JSON Extractor 提取 Token 做身份认证]] 🆕
+- [[JMeter - 必须显式设置 Content-Type Header 即便 body 是 JSON]] 🆕
+- [[JMeter - CSV 参数化必须勾选忽略首行否则第一个线程必败]] 🆕
 
 ### 框架调试
 
@@ -24,6 +27,11 @@ status: 完成
 ### 依赖管理
 
 - [[responses 库固定版本防兼容问题]]
+- [[Appium - UiAutomator2Options 导入路径（5.x 在子包）]]
+
+### SQL / 数据库
+
+- [[MySQL 窗口函数 - PARTITION BY 别加 ORDER BY 才能算整组占比]]
 
 ## 💡 何时来这里
 
