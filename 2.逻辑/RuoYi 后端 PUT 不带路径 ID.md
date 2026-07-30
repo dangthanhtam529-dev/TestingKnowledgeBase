@@ -76,7 +76,7 @@ api.delete_projects([1, 2, 3])
 - 响应格式：`{code, msg, data}`
 - HTTP 总是 200，错误信息在 msg
 - 列表响应：`{code, msg, rows, total}`
-- POST 新增**不返 data**（已记录在 [[后端 create 不返回 data]] 笔记）
+- POST 新增**不返 data**（已记录在 [[后端 create 不返回 data 是常见反 RESTful]] 笔记）
 
 ## 六、适用范围
 

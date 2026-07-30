@@ -154,9 +154,9 @@ adb shell cmd package resolve-activity --brief \
 
 ## 八、关联
 
-- [[Appium 5.x - UiAutomator2Options 在 appium.options.android 子包]]（工具维度，待补）
-- [[Android 11+ Activity exported 安全策略]]（逻辑维度，待补）
-- [[venv 必用 - Windows 多 Python 解释器场景]]（规则维度，待补）
+- [[Appium - UiAutomator2Options 导入路径（5.x 在子包）]]
+- [[Android - Activity exported 外部启动机制]]
+- [[Python 环境 - Windows 多解释器必须用 venv]]
 
 ---
 

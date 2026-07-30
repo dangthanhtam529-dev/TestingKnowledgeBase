@@ -9,6 +9,8 @@ confidence: ⭐⭐⭐
 
 # 真实事故 - Git 历史泄露 Apifox Token
 
+> `.env` 没加 `.gitignore` 就提交，敏感 token 永久留在 Git 历史里——撤销 token 是唯一可靠修复
+
 ## 一、发生时间
 2026-02-25（fastapi 项目）
 
@@ -72,7 +74,6 @@ Git 历史删不干净（其他人可能 fork 了）。**必须撤销 + 重新�
 
 ## 八、关联
 - [[配置文件含敏感信息必须加 .gitignore]]
-- [[日志文件含 DingTalk access_token]]
 
 ---
 

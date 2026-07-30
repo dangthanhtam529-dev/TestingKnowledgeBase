@@ -58,7 +58,6 @@ def auth_token(api_client):
 ## 五、关联
 
 - [[鉴权失败必须显式抛错]]
-- [[pytest fixture scope 选择]]
 
 ---
 

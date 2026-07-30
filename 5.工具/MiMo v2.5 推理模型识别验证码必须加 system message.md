@@ -1,8 +1,8 @@
 ---
 title: MiMo v2.5 推理模型识别验证码必须加 system message
 created: 2026-06-23
-tags: [#经验, #验证码, #MiMo, #Playwright]
-type: 经验
+tags: [#工具, #验证码, #MiMo, #Playwright, #AI]
+type: 工具
 status: 完成
 confidence: ⭐⭐⭐
 ---
@@ -68,7 +68,7 @@ resp = client.chat.completions.create(
 
 ## 五、关联
 
-- [[el-upload 图片上传在 Playwright 中的处理]]
+- [[Playwright 处理 el-upload 图片上传用 set_input_files]]
 
 ---
 

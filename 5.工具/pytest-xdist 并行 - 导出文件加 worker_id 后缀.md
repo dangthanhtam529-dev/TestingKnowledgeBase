@@ -83,7 +83,7 @@ allure.attach(
 
 ## 六、关联
 - [[多 worker 写同一日志文件行交错]]
-- [[pytest fixture scope 选择]]
+- [[Session fixture 失败用 SKIP 不用 assert]]
 
 ---
 

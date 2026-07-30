@@ -9,6 +9,8 @@ confidence: ⭐⭐⭐
 
 # assert_json_has 用 None 判断存在性的 bug
 
+> 断言工具不能用"值是否为 None"判断"字段是否存在"——`{"data": None}` 时字段存在但工具会误判不存在
+
 ## 一、发生时间
 2026-06-02（api-test-framework 审查时发现）
 
@@ -74,7 +76,6 @@ def assert_json_field_exists(response, key_path):
 
 ## 八、关联
 - [[接口测试 - 业务结果断言优于业务码]]
-- [[断言工具 - 四件套设计]]
 
 ---
 

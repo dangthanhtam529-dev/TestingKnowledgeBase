@@ -24,14 +24,21 @@ status: 完成
 
 - [[FastAPI 路由冲突调试技巧]]
 
+### 框架 / API 变更
+
+- [[Appium - UiAutomator2Options 导入路径（5.x 在子包）]]
+
 ### 依赖管理
 
 - [[responses 库固定版本防兼容问题]]
-- [[Appium - UiAutomator2Options 导入路径（5.x 在子包）]]
 
 ### SQL / 数据库
 
-- [[MySQL 窗口函数 - PARTITION BY 别加 ORDER BY 才能算整组占比]]
+- [[MySQL 窗口函数 - PARTITION BY 别加 ORDER BY]]
+
+### AI 工具集成
+
+- [[MiMo v2.5 推理模型识别验证码必须加 system message]]
 
 ## 💡 何时来这里
 

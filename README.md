@@ -28,15 +28,15 @@ TestingKnowledgeBase/
 ├── 0.元信息/              ← 模板、规范、索引
 ├── 1.规则/                ← 硬性要求（9 篇）
 ├── 2.逻辑/                ← 业务原理（7 篇）
-├── 3.经验/                ← 踩坑教训（13 篇）
+├── 3.经验/                ← 踩坑教训（18 篇）
 ├── 4.思维/                ← 测试方法论（7 篇）
-├── 5.工具/                ← 工具技巧（10 篇）
+├── 5.工具/                ← 工具技巧（11 篇）
 └── 6.AI基础/              ← AI/ML 基础（1 篇，2026-07-10 新增）
 ```
 
 ---
 
-## 🔥 6 个维度速览（47 篇笔记）
+## 🔥 6 个维度速览（53 篇笔记）
 
 | 维度 | 一句话 | 何时看 |
 |---|---|---|
@@ -78,11 +78,20 @@ TestingKnowledgeBase/
 
 - [[pytest-xdist 并行 - 导出文件加 worker_id 后缀]]
 - [[FastAPI 路由冲突调试技巧]]
-- [[MySQL 窗口函数 - PARTITION BY 别加 ORDER BY 才能算整组占比]]
+- [[MySQL 窗口函数 - PARTITION BY 别加 ORDER BY]]
 - [[Appium - UiAutomator2Options 导入路径（5.x 在子包）]]
 - [[Appium 项目 - 三连环启动坑（venv-导入路径-Activity 拒绝）]]
 - [[JMeter - CSV 参数化必须勾选忽略首行否则第一个线程必败]] 🆕
 - [[JMeter - Cookie 缺失时用 JSON Extractor 提取 Token 做身份认证]] 🆕
+- [[Playwright 处理 el-upload 图片上传用 set_input_files]]
+- [[MiMo v2.5 推理模型识别验证码必须加 system message]]
+
+### 💡 UI / Playwright 关键坑
+
+- [[Vue 3 RuoYi 移除了 .user-name 用 .user-avatar 判断登录]]
+- [[Playwright 内置等待是元素级的不是业务级的]]
+- [[SPA 路由切换 URL 变了但页面没重载的处理]]
+- [[storage_state 复用机制必须有测试触发才会生成]]
 
 ### 🤖 AI/ML 基础（2026-07-10 新增）
 
@@ -118,8 +127,8 @@ TestingKnowledgeBase/
 
 ## 🎯 仓库愿景
 
-**当前**：31 篇（2026-06-20 第二批）
-**6 个月后**：50+ 篇
+**当前**：53 篇（2026-07-30 第三批：库级审查 + 修复）
+**6 个月后**：80+ 篇
 **1 年后**：个人测试知识资产
 
 ---

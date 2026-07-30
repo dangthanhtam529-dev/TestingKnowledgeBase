@@ -1,7 +1,7 @@
 ---
-title: MySQL 窗口函数 - PARTITION BY 别加 ORDER BY 才能算整组占比
+title: MySQL 窗口函数 - PARTITION BY 别加 ORDER BY
 created: 2026-07-22
-tags: [#工具, #SQL, #MySQL, #窗口函数, #PARTITION BY]
+tags: [#工具, #SQL, #窗口函数, #PARTITION BY]
 type: 工具
 status: 完成
 difficulty: 中级

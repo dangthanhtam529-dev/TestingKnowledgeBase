@@ -72,7 +72,7 @@ for route in router.routes:
 
 ## 六、关联
 
-- [[FastAPI - 路由冲突调试]]
+- [[FastAPI 路由冲突调试技巧]]
 - [[接口测试 - 不能用 rows[-1] 或 rows[0] 拿 ID]]
 
 ---

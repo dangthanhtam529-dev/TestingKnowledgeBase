@@ -93,7 +93,7 @@ page = context.new_page()
 ## 七、关联
 
 - [[鉴权失败必须显式抛错]]
-- [[UI 测试 - Storage State 复用登录态]]
+- [[storage_state 复用机制必须有测试触发才会生成]]
 
 ---
 

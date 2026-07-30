@@ -9,6 +9,8 @@ confidence: ⭐⭐⭐
 
 # 真实事故 - 用 rows[-1] 误删生产数据
 
+> `rows[-1]` / `rows[0]` 拿 ID 是定时炸弹——测试通过但可能删了别人的数据，必须用 fixture + 唯一前缀 + 反查拿自己建的 ID
+
 ## 一、发生时间
 2026-06-02（api-test-framework 审查时发现 + 早前 fastapi 项目类似事故）
 

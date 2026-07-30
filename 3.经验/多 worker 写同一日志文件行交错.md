@@ -9,6 +9,8 @@ confidence: ⭐⭐⭐
 
 # 多 worker 写同一日志文件行交错
 
+> Python `logging.FileHandler` 不是并发安全的，并行测试时多个 worker 写同一文件导致日志行交错错乱
+
 ## 一、发生时间
 2026-06-02（api-test-framework P0-4 并行化后）
 

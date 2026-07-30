@@ -56,7 +56,7 @@ assert "/login" not in page.url
 
 ## 五、关联
 
-- [[storage_state 复用机制触发条件]]
+- [[storage_state 复用机制必须有测试触发才会生成]]
 
 ---
 

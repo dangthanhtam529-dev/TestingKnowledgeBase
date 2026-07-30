@@ -130,8 +130,6 @@ python -c "import xxx"   # ModuleNotFoundError
 ## 五、关联
 
 - [[Appium 项目 - 三连环启动坑（venv-导入路径-Activity 拒绝）]]（经验）—— 坑 1 的根因
-- [[Python 依赖管理 - 锁文件与 venv 配合]]（待补）
-- [[PyCharm venv 配置规范]]（待补）
 
 ---
 

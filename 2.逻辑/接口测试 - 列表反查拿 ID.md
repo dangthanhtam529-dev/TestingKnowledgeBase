@@ -1,7 +1,7 @@
 ---
 title: 接口测试 - 列表反查拿 ID
 created: 2026-06-20
-tags: [#逻辑, #接口测试, #数据隔离]
+tags: [#逻辑, #接口测试, #反查]
 type: 逻辑
 status: 完成
 confidence: ⭐⭐⭐

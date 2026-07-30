@@ -9,6 +9,8 @@ confidence: ⭐⭐
 
 # 5xx 静默重试可能掩盖 bug
 
+> 测试客户端对 5xx 自动重试会让"间歇性 bug"看起来稳定，导致有 bug 的接口通过测试——必须在测试环境关掉重试
+
 ## 一、发生时间
 2026-06-02（api-test-framework 审查报告"待评估"项）
 
@@ -61,8 +63,6 @@ class BaseClient:
 ```
 
 ## 七、关联
-- [[BaseClient 5xx 重试机制]]
-- [[测试稳定性 vs bug 暴露的权衡]]
 
 ---
 

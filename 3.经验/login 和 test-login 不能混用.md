@@ -1,5 +1,5 @@
 ---
-title: /login 和 /test/login 不能混用
+title: login 和 test-login 不能混用
 created: 2026-06-20
 tags: [#经验, #鉴权, #P0bug]
 type: 经验
@@ -8,6 +8,8 @@ confidence: ⭐⭐⭐
 ---
 
 # /login 和 /test/login 不能混用
+
+> 初始化用 `/test/login`（无验证码）但 `_refresh` 用 `/login`（有验证码），token 过期后刷新必失败——同语义接口必须路径一致
 
 ## 一、发生时间
 2026-06-02（api-test-framework P0-3 修复）

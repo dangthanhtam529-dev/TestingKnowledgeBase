@@ -101,7 +101,6 @@ confidence: ⭐⭐
 ## 六、关联
 
 - [[JMeter - Cookie 缺失时用 JSON Extractor 提取 Token 做身份认证]]（同系列，建议一起配）
-- [[HTTP Header Manager 作用域问题]]（如果有该笔记）
 
 ---
 
