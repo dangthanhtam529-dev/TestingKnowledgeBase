@@ -24,6 +24,7 @@ status: 完成
 - [[assert_json_has 用 None 判断存在性的 bug]]
 - [[login 和 test-login 不能混用]]
 - [[多 worker 写同一日志文件行交错]]
+- [[Appium 项目 - 三连环启动坑（venv-导入路径-Activity 拒绝）]]
 
 ### 🟠 待评估
 
